@@ -25,10 +25,4 @@ jobs:
       - name: Run tests
         run: pytest
 
-  deploy:
-    needs: build-test
-    if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    steps:
-      - name: Deploy
-        run: echo "Deploying build ${{ github.sha }}"
+  
